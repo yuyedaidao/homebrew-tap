@@ -1,6 +1,6 @@
 cask "leap" do
-  version "1.1.3"
-  sha256 "97223dbc729a1d484a6c22347c1306bad1c7618ee44e17202d5fdeac68538c63"
+  version "1.1.4"
+  sha256 "c8b62c2c2bb66fe9d7229e644fdd1be042df3990493ca8b6addaeeb19fd19f51"
 
   url "https://github.com/yuyedaidao/Leap/releases/download/v#{version}/Leap-#{version}-arm64.dmg"
   name "Leap"
